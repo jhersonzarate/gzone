@@ -1,0 +1,750 @@
+<!DOCTYPE html>
+<html lang="es">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   G-Zone - Tienda Online de Videojuegos
+  </title>
+  <link href="./css/index.css" rel="stylesheet"/>
+  <link href="./css/general.css" rel="stylesheet"/>
+  <link href="./css/carrusel.css" rel="stylesheet"/>
+  <link href="./css/productos.css" rel="stylesheet"/>
+  <link href="./imagenes/iconos/favicon.png" rel="icon" type="image/png"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet"/>
+ </head>
+ <body class="home-page">
+  <!-- Página de inicio de G-Zone: aquí se muestran banners, ofertas, juegos recomendados y accesos rápidos al catálogo. -->
+  <!-- Header -->
+  <header class="header">
+   <div class="container">
+    <div class="logo">
+     <img alt="alt" src="./imagenes/iconos/logo.png"/>
+    </div>
+    <!-- Botón hamburguesa -->
+    <div class="menu-toggle" id="menu-toggle">
+     <i class="fas fa-bars">
+     </i>
+    </div>
+    <!-- Menú original (desktop) -->
+    <nav class="nav">
+     <ul>
+      <li>
+       <a class="nav-link active" href="index.html">
+        Inicio
+       </a>
+      </li>
+      <li>
+       <a class="nav-link" href="catalogo.html">
+        Catálogo
+       </a>
+      </li>
+      <li>
+       <a class="nav-link" href="contactanos.html">
+        Contáctanos
+       </a>
+      </li>
+      <li>
+       <a class="nav-link" href="nosotros.html">
+        Nosotros
+       </a>
+      </li>
+     </ul>
+    </nav>
+    <!-- Acciones originales (desktop) -->
+    <div class="header-actions">
+     <div class="search-box">
+      <input id="search-input" placeholder="Buscar juegos..." type="text"/>
+      <button id="search-btn">
+       <i class="fas fa-search">
+       </i>
+      </button>
+     </div>
+     <button class="music-btn" id="playMusicBtn">
+      <i class="fas fa-music">
+      </i>
+     </button>
+     <div class="cart-icon" id="cart-toggle">
+      <i class="fas fa-shopping-cart">
+      </i>
+      <span class="cart-count" id="cart-count">
+       0
+      </span>
+     </div>
+    </div>
+    <audio id="bgMusic" loop="" src="./imagenes/testing/Feliz Navidad.mp3">
+    </audio>
+   </div>
+  </header>
+  <!-- Guirnalda de luces navideñas -->
+  <ul class="lightrope">
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+  </ul>
+  <div aria-hidden="true" class="snow-layer">
+   <div class="snow-layer-deep">
+   </div>
+  </div>
+  <!-- Hero Section -->
+  <section class="hero" id="inicio">
+   <div class="hero-content hero-content-image">
+    <img alt="Papá Noel recomendando el catálogo navideño de G-ZONE" class="hero-santa-image" src="./imagenes/integrantes/santa.png"/>
+   </div>
+  </section>
+  <!-- Carrusel -->
+  
+  <section class="main">
+   <!-- Resumen de la tienda -->
+   <section class="store-stats">
+    <div class="container">
+     <div class="store-stats-grid">
+      <article class="store-stat-card">
+       <span class="stat-label">
+        Juegos disponibles
+       </span>
+       <span class="stat-value">
+        +150
+       </span>
+       <span class="stat-sub">
+        Biblioteca en constante crecimiento
+       </span>
+      </article>
+      <article class="store-stat-card">
+       <span class="stat-label">
+        Ofertas activas
+       </span>
+       <span class="stat-value">
+        -50%
+       </span>
+       <span class="stat-sub">
+        Promociones por temporada gamer
+       </span>
+      </article>
+      <article class="store-stat-card">
+       <span class="stat-label">
+        Nivel de satisfacción
+       </span>
+       <span class="stat-value">
+        4.9★
+       </span>
+       <span class="stat-sub">
+        Basado en reseñas de jugadores
+       </span>
+      </article>
+     </div>
+    </div>
+   </section>
+   <!-- Destacados al estilo tienda -->
+   <section class="featured-row" id="destacados">
+    <div class="container">
+     <div class="featured-layout">
+      <article class="featured-main" id="featured-main-game">
+       <!-- Juego destacado se cargará dinámicamente -->
+       <div class="featured-placeholder">
+        <span>
+         Cargando juego destacado...
+        </span>
+       </div>
+      </article>
+      <aside class="featured-side">
+       <h3>
+        Destacados de hoy
+       </h3>
+       <ul class="featured-list" id="featured-list">
+        <!-- Lista de destacados -->
+       </ul>
+      </aside>
+     </div>
+    </div>
+   </section>
+   <!-- Ofertas Especiales -->
+   <section class="offers" id="ofertas">
+    <div class="container">
+     <h2>
+      Ofertas Especiales
+     </h2>
+     <div class="offers-grid" id="offers-grid">
+      <!-- Las ofertas se cargarán dinámicamente -->
+     </div>
+    </div>
+   </section>
+   <!-- Sección de Categorías -->
+   <section class="categories" id="categorias">
+    <div class="container">
+     <h2>
+      Categorías
+     </h2>
+     <div class="carousel-wrapper">
+      <!-- Grid de categorías -->
+      <div class="categories-grid" id="categories-carousel">
+       <div class="category-card" onclick="window.location.href = 'catalogo.html?category=all'">
+        Todas
+       </div>
+       <div class="category-card" onclick="window.location.href = 'catalogo.html?category=accion'">
+        Acción
+       </div>
+       <div class="category-card" onclick="window.location.href = 'catalogo.html?category=aventura'">
+        Aventura
+       </div>
+       <div class="category-card" onclick="window.location.href = 'catalogo.html?category=rpg'">
+        RPG
+       </div>
+       <div class="category-card" onclick="window.location.href = 'catalogo.html?category=deportes'">
+        Deportes
+       </div>
+       <div class="category-card" onclick="window.location.href = 'catalogo.html?category=estrategia'">
+        Estrategia
+       </div>
+      </div>
+     </div>
+    </div>
+   </section>
+   <!-- Sección RPG -->
+   <section class="category-products" id="rpg-products">
+    <div class="container">
+     <h2>
+      RPG
+     </h2>
+     <div class="carousel-wrapper">
+      <button class="carousel-btn left" data-target="rpg-carousel">
+       ←
+      </button>
+      <div class="carousel" id="rpg-carousel">
+       <!-- Juegos RPG generados dinámicamente aquí -->
+      </div>
+      <button class="carousel-btn right" data-target="rpg-carousel">
+       →
+      </button>
+     </div>
+    </div>
+   </section>
+   <!-- Sección Acción -->
+   <section class="category-products" id="accion-products">
+    <div class="container">
+     <h2>
+      Acción
+     </h2>
+     <div class="carousel-wrapper">
+      <button class="carousel-btn left" data-target="accion-carousel">
+       ←
+      </button>
+      <div class="carousel" id="accion-carousel">
+       <!-- Juegos Acción generados dinámicamente aquí -->
+      </div>
+      <button class="carousel-btn right" data-target="accion-carousel">
+       →
+      </button>
+     </div>
+    </div>
+   </section>
+   <!-- Sección Rol -->
+   <section class="category-products" id="rol-products">
+    <div class="container">
+     <h2>
+      Rol
+     </h2>
+     <div class="carousel-wrapper">
+      <button class="carousel-btn left" data-target="rol-carousel">
+       ←
+      </button>
+      <div class="carousel" id="rol-carousel">
+       <!-- Juegos Rol generados dinámicamente aquí -->
+      </div>
+      <button class="carousel-btn right" data-target="rol-carousel">
+       →
+      </button>
+     </div>
+    </div>
+   </section>
+   <!-- Sección Estrategia -->
+   <section class="category-products" id="estrategia-products">
+    <div class="container">
+     <h2>
+      Estrategia
+     </h2>
+     <div class="carousel-wrapper">
+      <button class="carousel-btn left" data-target="estrategia-carousel">
+       ←
+      </button>
+      <div class="carousel" id="estrategia-carousel">
+       <!-- Juegos Estrategia generados dinámicamente aquí -->
+      </div>
+      <button class="carousel-btn right" data-target="estrategia-carousel">
+       →
+      </button>
+     </div>
+    </div>
+   </section>
+   <!-- Recomendado para ti -->
+   <section class="recommended" id="recomendados">
+    <div class="container">
+     <div class="recommended-header">
+      <h2>
+       Recomendado para ti
+      </h2>
+      <p>
+       Una selección de juegos con alta valoración de la comunidad G-Zone.
+      </p>
+     </div>
+     <div class="recommended-grid" id="recommended-grid">
+      <!-- Recomendaciones dinámicas -->
+     </div>
+    </div>
+   </section>
+   <!-- Noticias y actualizaciones -->
+   <section class="news-updates" id="novedades">
+    <div class="container">
+     <div class="news-header">
+      <h2>
+       Noticias y actualizaciones
+      </h2>
+      <p>
+       Mantente al día con eventos, lanzamientos y promos especiales.
+      </p>
+     </div>
+     <div class="news-list">
+      <article class="news-item">
+       <span class="news-tag">
+        Evento
+       </span>
+       <h3>
+        Maratón navideña de ofertas
+       </h3>
+       <p>
+        Durante todo el mes tendrás descuentos escalonados en títulos AAA y juegos indies seleccionados.
+       </p>
+      </article>
+      <article class="news-item">
+       <span class="news-tag">
+        Lanzamiento
+       </span>
+       <h3>
+        Nuevos juegos de estrategia en el catálogo
+       </h3>
+       <p>
+        Agregamos más títulos para los fans de RTS y tácticos por turnos, inspirados en las mejores sagas del género.
+       </p>
+      </article>
+      <article class="news-item">
+       <span class="news-tag">
+        Comunidad
+       </span>
+       <h3>
+        Reseñas verificadas de jugadores
+       </h3>
+       <p>
+        Integramos más opiniones reales para ayudarte a decidir mejor antes de comprar.
+       </p>
+      </article>
+     </div>
+    </div>
+   </section>
+   <section class="testimonials" id="comentarios">
+    <div class="container">
+     <h2>
+      Comentarios de Nuestros Jugadores
+     </h2>
+     <div class="carousel-wrapper">
+      <div class="carousel">
+       <div class="testimonial">
+        <div class="user-info">
+         <img alt="Carlos R." class="avatar" src="./img/users/user1.jpg"/>
+         <div>
+          <span class="username">
+           Carlos R.
+          </span>
+          <span class="game">
+           - Cyberpunk 2077
+          </span>
+         </div>
+        </div>
+        <p>
+         "¡Excelente tienda! Compré un mouse gamer y llegó rápido."
+        </p>
+       </div>
+       <div class="testimonial">
+        <div class="user-info">
+         <img alt="Ana M." class="avatar" src="./img/users/user2.jpg"/>
+         <div>
+          <span class="username">
+           Ana M.
+          </span>
+          <span class="game">
+           - Elden Ring
+          </span>
+         </div>
+        </div>
+        <p>
+         "El catálogo tiene todos los juegos que quería. Muy recomendado."
+        </p>
+       </div>
+       <div class="testimonial">
+        <div class="user-info">
+         <img alt="Luis F." class="avatar" src="./img/users/user3.jpg"/>
+         <div>
+          <span class="username">
+           Luis F.
+          </span>
+          <span class="game">
+           - Fortnite
+          </span>
+         </div>
+        </div>
+        <p>
+         "La web es súper rápida y la atención es top. Volveré a comprar."
+        </p>
+       </div>
+       <div class="testimonial">
+        <div class="user-info">
+         <img alt="Sofía P." class="avatar" src="./img/users/user4.jpg"/>
+         <div>
+          <span class="username">
+           Sofía P.
+          </span>
+          <span class="game">
+           - League of Legends
+          </span>
+         </div>
+        </div>
+        <p>
+         "Recomiendo 100% G-Zone, tienen ofertas y productos gamer increíbles."
+        </p>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section>
+   <!-- Carrito de Compras (Modal) -->
+   <div class="cart-modal" id="cart-modal">
+    <div class="cart-content">
+     <div class="cart-header">
+      <h3>
+       Carrito de Compras
+      </h3>
+      <button class="close-cart" id="close-cart">
+       <i class="fas fa-times">
+       </i>
+      </button>
+     </div>
+     <div class="cart-items" id="cart-items">
+      <!-- Los items del carrito se mostrarán aquí -->
+     </div>
+     <div class="cart-footer">
+      <div class="cart-total">
+       <strong>
+        Total: S/
+        <span id="cart-total">
+         0.00
+        </span>
+       </strong>
+      </div>
+      <div class="cart-actions">
+       <button class="btn-secondary" id="clear-cart">
+        Vaciar Carrito
+       </button>
+       <button class="btn-primary" id="checkout">
+        Proceder al Pago
+       </button>
+      </div>
+     </div>
+    </div>
+   </div>
+   <!-- Modal de Pago -->
+   <div class="modal-overlay hidden" id="paymentModal">
+    <div class="modal-content">
+     <div class="modal-header">
+      <h2>
+       Métodos de pago
+      </h2>
+      <button class="close-btn" id="closePaymentModal">
+       ✕
+      </button>
+     </div>
+     <div class="modal-body">
+      <p>
+       Selecciona tu método de pago preferido para completar la compra.
+      </p>
+      <div class="payment-methods">
+       <label class="payment-option">
+        <input checked="" name="payment-method" type="radio" value="tarjeta"/>
+        <span>
+         Tarjeta de crédito / débito
+        </span>
+       </label>
+       <label class="payment-option">
+        <input name="payment-method" type="radio" value="yape"/>
+        <span>
+         Yape
+        </span>
+       </label>
+       <label class="payment-option">
+        <input name="payment-method" type="radio" value="plin"/>
+        <span>
+         Plin
+        </span>
+       </label>
+       <label class="payment-option">
+        <input name="payment-method" type="radio" value="paypal"/>
+        <span>
+         PayPal
+        </span>
+       </label>
+      </div>
+     </div>
+     <div class="modal-footer">
+      <button class="btn-secondary" id="cancelPayment">
+       Cancelar
+      </button>
+      <button class="btn-primary" id="confirmPayment">
+       Pagar ahora
+      </button>
+     </div>
+    </div>
+   </div>
+   <!-- Modal de Productos) -->
+   <div class="modal-overlay hidden" id="productModal">
+    <div class="modal-content">
+     <div class="modal-header">
+      <h2 id="modalTitle">
+       Título del Juego
+      </h2>
+      <button class="close-btn" id="closeModalBtn">
+       ✕
+      </button>
+     </div>
+     <div class="modal-body">
+      <div class="modal-grid">
+       <img alt="" class="modal-image" id="modalImage" src=""/>
+       <div class="modal-info">
+        <p class="modal-category">
+         <strong>
+          <span id="modalCategory">
+          </span>
+         </strong>
+        </p>
+        <div>
+         <h3>
+          Descripción
+         </h3>
+         <p id="modalDescription">
+         </p>
+        </div>
+        <div>
+         <h3>
+          Plataformas disponibles
+         </h3>
+         <div class="modal-platforms" id="modalPlatforms">
+         </div>
+        </div>
+        <div>
+         <h3>
+          Valoración
+         </h3>
+         <div class="modal-rating">
+          <div id="modalRatingStars">
+          </div>
+          <span id="modalRatingValue">
+          </span>
+         </div>
+        </div>
+        <div class="price-box">
+         <div class="price-original hidden" id="modalOriginalPriceBlock">
+          Precio original:
+          <span class="line-through" id="modalOriginalPrice">
+          </span>
+         </div>
+         <div class="price-main">
+          <span>
+           Precio:
+          </span>
+          <span class="price-value" id="modalPrice">
+          </span>
+         </div>
+         <div class="price-discount hidden" id="modalDiscountBlock">
+          <span class="discount-badge" id="modalDiscountBadge">
+          </span>
+          <span class="save-text" id="modalSavings">
+          </span>
+         </div>
+        </div>
+        <div class="modal-buttons">
+         <button class="btn-cart" id="modalAddToCartBtn">
+          🛒 Añadir al Carrito
+         </button>
+         <button class="btn-buy">
+          Comprar Ahora
+         </button>
+        </div>
+       </div>
+      </div>
+     </div>
+    </div>
+   </div>
+  </section>
+  <!-- Footer -->
+  <footer class="footer" id="contacto">
+   <div class="container">
+    <div class="footer-content">
+     <div class="footer-section">
+      <h3>
+       G-Zone
+      </h3>
+      <p>
+       Tu tienda online de videojuegos de confianza
+      </p>
+      <div class="social-links">
+       <a href="#">
+        <i class="fab fa-facebook">
+        </i>
+       </a>
+       <a href="#">
+        <i class="fab fa-twitter">
+        </i>
+       </a>
+       <a href="#">
+        <i class="fab fa-instagram">
+        </i>
+       </a>
+       <a href="#">
+        <i class="fab fa-youtube">
+        </i>
+       </a>
+      </div>
+     </div>
+     <div class="footer-section">
+      <h4>
+       Información
+      </h4>
+      <ul>
+       <li>
+        <a href="#">
+         Sobre nosotros
+        </a>
+       </li>
+       <li>
+        <a href="#">
+         Términos y condiciones
+        </a>
+       </li>
+       <li>
+        <a href="#">
+         Política de privacidad
+        </a>
+       </li>
+       <li>
+        <a href="#">
+         Devoluciones
+        </a>
+       </li>
+      </ul>
+     </div>
+     <div class="footer-section">
+      <h4>
+       Soporte
+      </h4>
+      <ul>
+       <li>
+        <a href="#">
+         Centro de ayuda
+        </a>
+       </li>
+       <li>
+        <a href="contactanos.html">
+         Contacto
+        </a>
+       </li>
+       <li>
+        <a href="#">
+         Chat en vivo
+        </a>
+       </li>
+       <li>
+        <a href="#">
+         FAQ
+        </a>
+       </li>
+      </ul>
+     </div>
+     <div class="footer-section">
+      <h4>
+       Newsletter
+      </h4>
+      <p>
+       Suscríbete para recibir ofertas exclusivas
+      </p>
+      <div class="newsletter">
+       <input placeholder="Tu email" type="email"/>
+       <button>
+        Suscribirse
+       </button>
+      </div>
+     </div>
+    </div>
+    <div class="footer-bottom">
+     <p>
+      © 2025 G-Zone. Todos los derechos reservados.
+     </p>
+    </div>
+   </div>
+  </footer>
+  <!-- Overlay para el modal del carrito -->
+  <div class="overlay" id="overlay">
+  </div>
+  <!-- Scripts -->
+  <script src="./js/header.js">
+  </script>
+  <script src="./js/data.js">
+  </script>
+  <script src="./js/auth.js">
+  </script>
+  <script src="./js/cart.js">
+  </script>
+  <script src="./js/productos.js">
+  </script>
+  <!-- Mueve productos.js antes -->
+  <script src="./js/index.js">
+  </script>
+  <script src="./js/carrusel.js">
+  </script>
+  <script src="./js/music.js">
+  </script>
+ </body>
+</html>

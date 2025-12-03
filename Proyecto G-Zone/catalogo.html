@@ -1,0 +1,694 @@
+<!DOCTYPE html>
+<html lang="es">
+ <head>
+  <meta charset="utf-8"/>
+  <title>
+   G-Zone - Tienda Online de Videojuegos
+  </title>
+  <link href="./css/general.css" rel="stylesheet"/>
+  <link href="./css/productos.css" rel="stylesheet"/>
+  <link href="./imagenes/iconos/favicon.png" rel="icon" type="image/png"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet"/>
+ </head>
+ <body class="catalog-page">
+  <!-- Página de catálogo: permite filtrar y buscar videojuegos utilizando GestorProductos y el carrito de compras. -->
+  <!-- Header -->
+  <header class="header">
+   <div class="container">
+    <div class="logo">
+     <img alt="alt" src="./imagenes/iconos/logo.png"/>
+    </div>
+    <!-- Botón hamburguesa -->
+    <div class="menu-toggle" id="menu-toggle">
+     <i class="fas fa-bars">
+     </i>
+    </div>
+    <!-- Menú original (desktop) -->
+    <nav class="nav">
+     <ul>
+      <li>
+       <a class="nav-link" href="index.html">
+        Inicio
+       </a>
+      </li>
+      <li>
+       <a class="nav-link active" href="catalogo.html">
+        Catálogo
+       </a>
+      </li>
+      <li>
+       <a class="nav-link" href="contactanos.html">
+        Contáctanos
+       </a>
+      </li>
+      <li>
+       <a class="nav-link" href="nosotros.html">
+        Nosotros
+       </a>
+      </li>
+     </ul>
+    </nav>
+    <!-- Acciones originales (desktop) -->
+    <div class="header-actions">
+     <div class="search-box">
+      <input id="search-input" placeholder="Buscar juegos..." type="text"/>
+      <button id="search-btn">
+       <i class="fas fa-search">
+       </i>
+      </button>
+     </div>
+     <button class="music-btn" id="playMusicBtn">
+      <i class="fas fa-music">
+      </i>
+     </button>
+     <div class="cart-icon" id="cart-toggle">
+      <i class="fas fa-shopping-cart">
+      </i>
+      <span class="cart-count" id="cart-count">
+       0
+      </span>
+     </div>
+    </div>
+    <audio id="bgMusic" loop="" src="./imagenes/testing/SHOP.mp3">
+    </audio>
+   </div>
+  </header>
+  <ul class="lightrope">
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+  </ul>
+  <div aria-hidden="true" class="snow-layer">
+   <div class="snow-layer-deep">
+   </div>
+  </div>
+  <!-- Page Header -->
+  <br/>
+  <br/>
+  <br/>
+  <section class="page-header">
+   <div class="container">
+    <h1>
+     Catálogo de juegos
+    </h1>
+    <p>
+     Filtra, compara y encuentra el próximo título ideal para estas fiestas.
+    </p>
+   </div>
+  </section>
+  <!-- Catálogo con filtros laterales -->
+  <section class="catalog-layout" id="productos">
+   <div class="container catalog-layout-inner">
+    <aside class="catalog-sidebar">
+     <div class="filters-panel">
+      <div class="filters-header-modern">
+       <div class="filters-title-row">
+        <span class="filters-icon">
+         🎯
+        </span>
+        <h2>
+         Filtros
+        </h2>
+       </div>
+       <p class="filters-subtitle">
+        Refina tu búsqueda por género, plataforma, precio y más.
+       </p>
+      </div>
+      <details class="filter-block" open="">
+       <summary>
+        🎮 Géneros
+       </summary>
+       <div class="filter-block-body">
+        <label class="filter-option">
+         <input class="filter-genre" type="checkbox" value="accion"/>
+         <span>
+          Acción
+         </span>
+        </label>
+        <label class="filter-option">
+         <input class="filter-genre" type="checkbox" value="aventura"/>
+         <span>
+          Aventura
+         </span>
+        </label>
+        <label class="filter-option">
+         <input class="filter-genre" type="checkbox" value="rpg"/>
+         <span>
+          RPG
+         </span>
+        </label>
+        <label class="filter-option">
+         <input class="filter-genre" type="checkbox" value="estrategia"/>
+         <span>
+          Estrategia
+         </span>
+        </label>
+        <label class="filter-option">
+         <input class="filter-genre" type="checkbox" value="deportes"/>
+         <span>
+          Deportes
+         </span>
+        </label>
+        <label class="filter-option">
+         <input class="filter-genre" type="checkbox" value="horror"/>
+         <span>
+          Horror
+         </span>
+        </label>
+        <label class="filter-option">
+         <input class="filter-genre" type="checkbox" value="lucha"/>
+         <span>
+          Lucha
+         </span>
+        </label>
+       </div>
+      </details>
+      <details class="filter-block">
+       <summary>
+        🎮 Plataformas
+       </summary>
+       <div class="filter-block-body">
+        <label class="filter-option">
+         <input class="filter-platform" type="checkbox" value="pc"/>
+         <span>
+          💻 PC
+         </span>
+        </label>
+        <label class="filter-option">
+         <input class="filter-platform" type="checkbox" value="ps"/>
+         <span>
+          🎮 PlayStation
+         </span>
+        </label>
+        <label class="filter-option">
+         <input class="filter-platform" type="checkbox" value="xbox"/>
+         <span>
+          🎮 Xbox
+         </span>
+        </label>
+        <label class="filter-option">
+         <input class="filter-platform" type="checkbox" value="nintendo"/>
+         <span>
+          🎮 Nintendo Switch
+         </span>
+        </label>
+       </div>
+      </details>
+      <details class="filter-block">
+       <summary>
+        🔥 Ofertas especiales
+       </summary>
+       <div class="filter-block-body">
+        <label class="filter-option">
+         <input class="filter-offer" name="offers" type="radio" value="15"/>
+         <span>
+          Más de 15% descuento
+         </span>
+        </label>
+        <label class="filter-option">
+         <input class="filter-offer" name="offers" type="radio" value="10"/>
+         <span>
+          Más de 10% descuento
+         </span>
+        </label>
+        <label class="filter-option">
+         <input class="filter-offer" name="offers" type="radio" value="any"/>
+         <span>
+          Cualquier oferta
+         </span>
+        </label>
+        <label class="filter-option">
+         <input checked="" class="filter-offer" name="offers" type="radio" value="none"/>
+         <span>
+          Sin filtro de oferta
+         </span>
+        </label>
+       </div>
+      </details>
+      <details class="filter-block">
+       <summary>
+        💰 Rango de precio
+       </summary>
+       <div class="filter-block-body">
+        <div class="price-range-row">
+         <input id="price-range" max="1000" min="0" type="range" value="1000">
+          <div class="price-range-labels">
+           <span>
+            S/0
+           </span>
+           <span>
+            S/1000
+           </span>
+          </div>
+         </input>
+        </div>
+       </div>
+      </details>
+      <details class="filter-block">
+       <summary>
+        ⭐ Valoración mínima
+       </summary>
+       <div class="filter-block-body rating-options">
+        <label class="filter-option">
+         <input class="filter-rating" name="rating" type="radio" value="4"/>
+         <span>
+          4 estrellas o más
+         </span>
+        </label>
+        <label class="filter-option">
+         <input class="filter-rating" name="rating" type="radio" value="3"/>
+         <span>
+          3 estrellas o más
+         </span>
+        </label>
+        <label class="filter-option">
+         <input class="filter-rating" name="rating" type="radio" value="2"/>
+         <span>
+          2 estrellas o más
+         </span>
+        </label>
+        <label class="filter-option">
+         <input class="filter-rating" name="rating" type="radio" value="1"/>
+         <span>
+          Cualquier valoración
+         </span>
+        </label>
+       </div>
+      </details>
+      <button class="clear-filters-btn" id="clear-filters-btn">
+       Limpiar filtros
+      </button>
+      <!-- Selects originales ocultos para compatibilidad con la lógica existente -->
+      <div aria-hidden="true" class="legacy-filters">
+       <label for="category-filter">
+        Categoría
+       </label>
+       <select id="category-filter">
+        <option value="all">
+         Todas las categorías
+        </option>
+        <option value="accion">
+         Acción
+        </option>
+        <option value="aventura">
+         Aventura
+        </option>
+        <option value="rpg">
+         RPG
+        </option>
+        <option value="estrategia">
+         Estrategia
+        </option>
+        <option value="deportes">
+         Deportes
+        </option>
+        <option value="horror">
+         Horror
+        </option>
+        <option value="lucha">
+         Lucha
+        </option>
+        <option value="plataformas">
+         Plataformas
+        </option>
+       </select>
+       <label for="platform-filter">
+        Plataforma
+       </label>
+       <select id="platform-filter">
+        <option value="all">
+         Todas las plataformas
+        </option>
+        <option value="pc">
+         PC
+        </option>
+        <option value="ps">
+         PlayStation
+        </option>
+        <option value="xbox">
+         Xbox
+        </option>
+        <option value="nintendo">
+         Nintendo
+        </option>
+       </select>
+       <label for="price-filter">
+        Rango de precios
+       </label>
+       <select id="price-filter">
+        <option value="all">
+         Todos los precios
+        </option>
+        <option value="0-20">
+         S/0 - S/20
+        </option>
+        <option value="20-40">
+         S/20 - S/40
+        </option>
+        <option value="40-60">
+         S/40 - S/60
+        </option>
+        <option value="60+">
+         S/60+
+        </option>
+       </select>
+      </div>
+     </div>
+    </aside>
+    <div class="catalog-main">
+     <div class="products-grid" id="products-grid">
+      <!-- Los productos se cargarán dinámicamente con JavaScript -->
+     </div>
+    </div>
+   </div>
+  </section>
+  <!-- Carrito de Compras (Modal) -->
+  <div class="cart-modal" id="cart-modal">
+   <div class="cart-content">
+    <div class="cart-header">
+     <h3>
+      Carrito de Compras
+     </h3>
+     <button class="close-cart" id="close-cart">
+      <i class="fas fa-times">
+      </i>
+     </button>
+    </div>
+    <div class="cart-items" id="cart-items">
+     <!-- Los items del carrito se mostrarán aquí -->
+    </div>
+    <div class="cart-footer">
+     <div class="cart-total">
+      <strong>
+       Total: S/
+       <span id="cart-total">
+        0.00
+       </span>
+      </strong>
+     </div>
+     <div class="cart-actions">
+      <button class="btn-secondary" id="clear-cart">
+       Vaciar Carrito
+      </button>
+      <button class="btn-primary" id="checkout">
+       Proceder al Pago
+      </button>
+     </div>
+    </div>
+   </div>
+  </div>
+  <!-- Modal de Pago -->
+  <div class="modal-overlay hidden" id="paymentModal">
+   <div class="modal-content">
+    <div class="modal-header">
+     <h2>
+      Métodos de pago
+     </h2>
+     <button class="close-btn" id="closePaymentModal">
+      ✕
+     </button>
+    </div>
+    <div class="modal-body">
+     <p>
+      Selecciona tu método de pago preferido para completar la compra.
+     </p>
+     <div class="payment-methods">
+      <label class="payment-option">
+       <input checked="" name="payment-method" type="radio" value="tarjeta"/>
+       <span>
+        Tarjeta de crédito / débito
+       </span>
+      </label>
+      <label class="payment-option">
+       <input name="payment-method" type="radio" value="yape"/>
+       <span>
+        Yape
+       </span>
+      </label>
+      <label class="payment-option">
+       <input name="payment-method" type="radio" value="plin"/>
+       <span>
+        Plin
+       </span>
+      </label>
+      <label class="payment-option">
+       <input name="payment-method" type="radio" value="paypal"/>
+       <span>
+        PayPal
+       </span>
+      </label>
+     </div>
+    </div>
+    <div class="modal-footer">
+     <button class="btn-secondary" id="cancelPayment">
+      Cancelar
+     </button>
+     <button class="btn-primary" id="confirmPayment">
+      Pagar ahora
+     </button>
+    </div>
+   </div>
+  </div>
+  <!-- Modal de Productos) -->
+  <div class="modal-overlay hidden" id="productModal">
+   <div class="modal-content">
+    <div class="modal-header">
+     <h2 id="modalTitle">
+      Título del Juego
+     </h2>
+     <button class="close-btn" id="closeModalBtn">
+      ✕
+     </button>
+    </div>
+    <div class="modal-body">
+     <div class="modal-grid">
+      <img alt="" class="modal-image" id="modalImage" src=""/>
+      <div class="modal-info">
+       <p class="modal-category">
+        <strong>
+         <span id="modalCategory">
+         </span>
+        </strong>
+       </p>
+       <div>
+        <h3>
+         Descripción
+        </h3>
+        <p id="modalDescription">
+        </p>
+       </div>
+       <div>
+        <h3>
+         Plataformas disponibles
+        </h3>
+        <div class="modal-platforms" id="modalPlatforms">
+        </div>
+       </div>
+       <div>
+        <h3>
+         Valoración
+        </h3>
+        <div class="modal-rating">
+         <div id="modalRatingStars">
+         </div>
+         <span id="modalRatingValue">
+         </span>
+        </div>
+       </div>
+       <div class="price-box">
+        <div class="price-original hidden" id="modalOriginalPriceBlock">
+         Precio original:
+         <span class="line-through" id="modalOriginalPrice">
+         </span>
+        </div>
+        <div class="price-main">
+         <span>
+          Precio:
+         </span>
+         <span class="price-value" id="modalPrice">
+         </span>
+        </div>
+        <div class="price-discount hidden" id="modalDiscountBlock">
+         <span class="discount-badge" id="modalDiscountBadge">
+         </span>
+         <span class="save-text" id="modalSavings">
+         </span>
+        </div>
+       </div>
+       <div class="modal-buttons">
+        <button class="btn-cart" id="modalAddToCartBtn">
+         🛒 Añadir al Carrito
+        </button>
+        <button class="btn-buy">
+         Comprar Ahora
+        </button>
+       </div>
+      </div>
+     </div>
+    </div>
+   </div>
+  </div>
+  <!-- Footer -->
+  <footer class="footer" id="contacto">
+   <div class="container">
+    <div class="footer-content">
+     <div class="footer-section">
+      <h3>
+       G-Zone
+      </h3>
+      <p>
+       Tu tienda online de videojuegos de confianza
+      </p>
+      <div class="social-links">
+       <a href="#">
+        <i class="fab fa-facebook">
+        </i>
+       </a>
+       <a href="#">
+        <i class="fab fa-twitter">
+        </i>
+       </a>
+       <a href="#">
+        <i class="fab fa-instagram">
+        </i>
+       </a>
+       <a href="#">
+        <i class="fab fa-youtube">
+        </i>
+       </a>
+      </div>
+     </div>
+     <div class="footer-section">
+      <h4>
+       Información
+      </h4>
+      <ul>
+       <li>
+        <a href="#">
+         Sobre nosotros
+        </a>
+       </li>
+       <li>
+        <a href="#">
+         Términos y condiciones
+        </a>
+       </li>
+       <li>
+        <a href="#">
+         Política de privacidad
+        </a>
+       </li>
+       <li>
+        <a href="#">
+         Devoluciones
+        </a>
+       </li>
+      </ul>
+     </div>
+     <div class="footer-section">
+      <h4>
+       Soporte
+      </h4>
+      <ul>
+       <li>
+        <a href="#">
+         Centro de ayuda
+        </a>
+       </li>
+       <li>
+        <a href="contactanos.html">
+         Contacto
+        </a>
+       </li>
+       <li>
+        <a href="#">
+         Chat en vivo
+        </a>
+       </li>
+       <li>
+        <a href="#">
+         FAQ
+        </a>
+       </li>
+      </ul>
+     </div>
+     <div class="footer-section">
+      <h4>
+       Newsletter
+      </h4>
+      <p>
+       Suscríbete para recibir ofertas exclusivas
+      </p>
+      <div class="newsletter">
+       <input placeholder="Tu email" type="email"/>
+       <button>
+        Suscribirse
+       </button>
+      </div>
+     </div>
+    </div>
+    <div class="footer-bottom">
+     <p>
+      © 2025 G-Zone. Todos los derechos reservados.
+     </p>
+    </div>
+   </div>
+  </footer>
+  <!-- Overlay para el modal del carrito -->
+  <div class="overlay" id="overlay">
+  </div>
+  <!-- Scripts -->
+  <script src="./js/header.js">
+  </script>
+  <script src="./js/data.js">
+  </script>
+  <script src="./js/auth.js">
+  </script>
+  <script src="./js/cart.js">
+  </script>
+  <script src="./js/productos.js">
+  </script>
+  <script src="./js/catalogo.js">
+  </script>
+  <script src="./js/music.js">
+  </script>
+  </script>
+ </body>
+</html>

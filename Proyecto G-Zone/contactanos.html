@@ -1,0 +1,511 @@
+<!DOCTYPE html>
+<html lang="es">
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+  <title>
+   G-Zone - Tienda Online de Videojuegos
+  </title>
+  <link href="./css/general.css" rel="stylesheet"/>
+  <link href="./css/productos.css" rel="stylesheet"/>
+  <link href="./imagenes/iconos/favicon.png" rel="icon" type="image/png"/>
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet"/>
+ </head>
+ <body class="contact-page">
+  <!-- Página de contacto: formulario para que el usuario envíe consultas y vea la información de ubicación de la tienda. -->
+  <!-- Header -->
+  <header class="header">
+   <div class="container">
+    <div class="logo">
+     <img alt="alt" src="./imagenes/iconos/logo.png"/>
+    </div>
+    <!-- Botón hamburguesa -->
+    <div class="menu-toggle" id="menu-toggle">
+     <i class="fas fa-bars">
+     </i>
+    </div>
+    <!-- Menú original (desktop) -->
+    <nav class="nav">
+     <ul>
+      <li>
+       <a class="nav-link" href="index.html">
+        Inicio
+       </a>
+      </li>
+      <li>
+       <a class="nav-link" href="catalogo.html">
+        Catálogo
+       </a>
+      </li>
+      <li>
+       <a class="nav-link active" href="contactanos.html">
+        Contáctanos
+       </a>
+      </li>
+      <li>
+       <a class="nav-link" href="nosotros.html">
+        Nosotros
+       </a>
+      </li>
+     </ul>
+    </nav>
+    <!-- Acciones originales (desktop) -->
+    <div class="header-actions">
+     <div class="search-box">
+      <input id="search-input" placeholder="Buscar juegos..." type="text"/>
+      <button id="search-btn">
+       <i class="fas fa-search">
+       </i>
+      </button>
+     </div>
+     <button class="music-btn" id="playMusicBtn">
+      <i class="fas fa-music">
+      </i>
+     </button>
+     <div class="cart-icon" id="cart-toggle">
+      <i class="fas fa-shopping-cart">
+      </i>
+      <span class="cart-count" id="cart-count">
+       0
+      </span>
+     </div>
+    </div>
+    <audio id="bgMusic" loop="" src="./imagenes/testing/Feliz Navidad.mp3">
+    </audio>
+   </div>
+  </header>
+  <ul class="lightrope">
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+   <li>
+   </li>
+  </ul>
+  <div aria-hidden="true" class="snow-layer">
+   <div class="snow-layer-deep">
+   </div>
+  </div>
+  <!-- Page Header -->
+  <br/>
+  <br/>
+  <br/>
+  <section class="page-header">
+   <div class="container">
+    <h1>
+     Contáctanos
+    </h1>
+    <p>
+     Estamos aquí para ayudarte con cualquier consulta
+    </p>
+   </div>
+  </section>
+  <!-- Contact Section -->
+  <section class="contact-section">
+   <div class="container">
+    <div class="contact-grid">
+     <div class="contact-info">
+      <h2>
+       Información de Contacto
+      </h2>
+      <div class="contact-item">
+       <i class="fas fa-map-marker-alt">
+       </i>
+       <div>
+        <h3>
+         Dirección
+        </h3>
+        <p>
+         Ubícanos aquí: Universidad Tecnológica del Perú (UTP), sede Lima Sur.
+        </p>
+        <div class="map-box">
+         <iframe allowfullscreen="" height="200" loading="lazy" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d6507.483672943929!2d-76.97325448822178!3d-12.193990533219223!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9105b9a26836ac01%3A0x4fd233c0d43ca479!2sUniversidad%20Tecnol%C3%B3gica%20del%20Per%C3%BA%20UTP!5e0!3m2!1ses!2spe!4v1764128898315!5m2!1ses!2spe" style="border:0;" width="100%">
+         </iframe>
+        </div>
+       </div>
+      </div>
+      <div class="contact-item">
+       <i class="fas fa-phone">
+       </i>
+       <div>
+        <h3>
+         Teléfono
+        </h3>
+        <p>
+         SOS G-Zone
+        </p>
+       </div>
+      </div>
+      <div class="contact-item">
+       <i class="fas fa-envelope">
+       </i>
+       <div>
+        <h3>
+         Email
+        </h3>
+        <p>
+         proyecto G-Zone(En proceso)
+        </p>
+       </div>
+      </div>
+      <div class="contact-item">
+       <i class="fas fa-clock">
+       </i>
+       <div>
+        <h3>
+         Horario de Atención
+        </h3>
+        <p>
+         Lunes a Viernes: 9:00 - 18:00
+         <br/>
+         Sábados: 10:00 - 14:00
+        </p>
+       </div>
+      </div>
+     </div>
+     <div class="contact-form">
+      <h2>
+       Envíanos un Mensaje
+      </h2>
+      <form action="https://formsubmit.co/Kenny.sebastian.gc@gmail.com" id="contact-form" method="POST">
+       <div class="form-group">
+        <label for="name">
+         Nombre *
+        </label>
+        <input id="name" name="name" required="" type="text"/>
+       </div>
+       <div class="form-group">
+        <label for="email">
+         Email *
+        </label>
+        <input id="email" name="email" required="" type="email"/>
+       </div>
+       <div class="form-group">
+        <label for="subject">
+         Asunto *
+        </label>
+        <select id="subject" name="subject" required="">
+         <option value="">
+          Selecciona un asunto
+         </option>
+         <option value="soporte">
+          Soporte Técnico
+         </option>
+         <option value="pedido">
+          Consulta sobre Pedido
+         </option>
+         <option value="devolucion">
+          Devolución
+         </option>
+         <option value="sugerencia">
+          Sugerencia
+         </option>
+         <option value="otro">
+          Otro
+         </option>
+        </select>
+       </div>
+       <div class="form-group">
+        <label for="message">
+         Mensaje *
+        </label>
+        <textarea id="message" name="message" required="" rows="5"></textarea>
+       </div>
+       <button class="submit-btn" type="submit">
+        <i class="fas fa-paper-plane">
+        </i>
+        Enviar Mensaje
+       </button>
+      </form>
+     </div>
+    </div>
+   </div>
+  </section>
+  <!-- FAQ Section -->
+  <section class="faq-section">
+   <div class="container">
+    <h2>
+     Preguntas Frecuentes
+    </h2>
+    <div class="faq-grid">
+     <div class="faq-item">
+      <h3>
+       ¿Cómo puedo realizar un pedido?
+      </h3>
+      <p>
+       Simplemente navega por nuestro catálogo, agrega los juegos que desees al carrito y procede al checkout.
+      </p>
+     </div>
+     <div class="faq-item">
+      <h3>
+       ¿Qué métodos de pago aceptan?
+      </h3>
+      <p>
+       Aceptamos tarjetas de crédito/débito, PayPal y transferencias bancarias.
+      </p>
+     </div>
+     <div class="faq-item">
+      <h3>
+       ¿Cuánto tiempo tarda la entrega?
+      </h3>
+      <p>
+       Los juegos digitales se entregan instantáneamente. Los juegos físicos tardan 2-3 días laborables.
+      </p>
+     </div>
+     <div class="faq-item">
+      <h3>
+       ¿Puedo devolver un juego?
+      </h3>
+      <p>
+       Los juegos digitales no se pueden devolver una vez descargados. Los juegos físicos se pueden devolver en 14 días.
+      </p>
+     </div>
+    </div>
+   </div>
+  </section>
+  <!-- Modal de Pago -->
+  <div class="modal-overlay hidden" id="paymentModal">
+   <div class="modal-content">
+    <div class="modal-header">
+     <h2>
+      Métodos de pago
+     </h2>
+     <button class="close-btn" id="closePaymentModal">
+      ✕
+     </button>
+    </div>
+    <div class="modal-body">
+     <p>
+      Selecciona tu método de pago preferido para completar la compra.
+     </p>
+     <div class="payment-methods">
+      <label class="payment-option">
+       <input checked="" name="payment-method" type="radio" value="tarjeta"/>
+       <span>
+        Tarjeta de crédito / débito
+       </span>
+      </label>
+      <label class="payment-option">
+       <input name="payment-method" type="radio" value="yape"/>
+       <span>
+        Yape
+       </span>
+      </label>
+      <label class="payment-option">
+       <input name="payment-method" type="radio" value="plin"/>
+       <span>
+        Plin
+       </span>
+      </label>
+      <label class="payment-option">
+       <input name="payment-method" type="radio" value="paypal"/>
+       <span>
+        PayPal
+       </span>
+      </label>
+     </div>
+    </div>
+    <div class="modal-footer">
+     <button class="btn-secondary" id="cancelPayment">
+      Cancelar
+     </button>
+     <button class="btn-primary" id="confirmPayment">
+      Pagar ahora
+     </button>
+    </div>
+   </div>
+  </div>
+  <!-- Carrito de Compras (Modal) -->
+  <div class="cart-modal" id="cart-modal">
+   <div class="cart-content">
+    <div class="cart-header">
+     <h3>
+      Carrito de Compras
+     </h3>
+     <button class="close-cart" id="close-cart">
+      <i class="fas fa-times">
+      </i>
+     </button>
+    </div>
+    <div class="cart-items" id="cart-items">
+     <!-- Los items del carrito se mostrarán aquí -->
+    </div>
+    <div class="cart-footer">
+     <div class="cart-total">
+      <strong>
+       Total: S/
+       <span id="cart-total">
+        0.00
+       </span>
+      </strong>
+     </div>
+     <div class="cart-actions">
+      <button class="btn-secondary" id="clear-cart">
+       Vaciar Carrito
+      </button>
+      <button class="btn-primary" id="checkout">
+       Proceder al Pago
+      </button>
+     </div>
+    </div>
+   </div>
+  </div>
+  <!-- Footer -->
+  <footer class="footer" id="contacto">
+   <div class="container">
+    <div class="footer-content">
+     <div class="footer-section">
+      <h3>
+       G-Zone
+      </h3>
+      <p>
+       Tu tienda online de videojuegos de confianza
+      </p>
+      <div class="social-links">
+       <a href="#">
+        <i class="fab fa-facebook">
+        </i>
+       </a>
+       <a href="#">
+        <i class="fab fa-twitter">
+        </i>
+       </a>
+       <a href="#">
+        <i class="fab fa-instagram">
+        </i>
+       </a>
+       <a href="#">
+        <i class="fab fa-youtube">
+        </i>
+       </a>
+      </div>
+     </div>
+     <div class="footer-section">
+      <h4>
+       Información
+      </h4>
+      <ul>
+       <li>
+        <a href="#">
+         Sobre nosotros
+        </a>
+       </li>
+       <li>
+        <a href="#">
+         Términos y condiciones
+        </a>
+       </li>
+       <li>
+        <a href="#">
+         Política de privacidad
+        </a>
+       </li>
+       <li>
+        <a href="#">
+         Devoluciones
+        </a>
+       </li>
+      </ul>
+     </div>
+     <div class="footer-section">
+      <h4>
+       Soporte
+      </h4>
+      <ul>
+       <li>
+        <a href="#">
+         Centro de ayuda
+        </a>
+       </li>
+       <li>
+        <a href="contactanos.html">
+         Contacto
+        </a>
+       </li>
+       <li>
+        <a href="#">
+         Chat en vivo
+        </a>
+       </li>
+       <li>
+        <a href="#">
+         FAQ
+        </a>
+       </li>
+      </ul>
+     </div>
+     <div class="footer-section">
+      <h4>
+       Newsletter
+      </h4>
+      <p>
+       Suscríbete para recibir ofertas exclusivas
+      </p>
+      <div class="newsletter">
+       <input placeholder="Tu email" type="email"/>
+       <button>
+        Suscribirse
+       </button>
+      </div>
+     </div>
+    </div>
+    <div class="footer-bottom">
+     <p>
+      © 2025 G-Zone. Todos los derechos reservados.
+     </p>
+    </div>
+   </div>
+  </footer>
+  <!-- Overlay para el modal del carrito -->
+  <div class="overlay" id="overlay">
+  </div>
+  <!-- Scripts -->
+  <script src="./js/header.js">
+  </script>
+  <script src="./js/data.js">
+  </script>
+  <script src="./js/auth.js">
+  </script>
+  <script src="./js/cart.js">
+  </script>
+  <script src="./js/contactanos.js">
+  </script>
+  <script src="./js/music.js">
+  </script>
+  </script>
+ </body>
+</html>

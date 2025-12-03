@@ -1,0 +1,319 @@
+/* ================================================
+   Hoja de estilos carrusel.css
+   - Estilos para el carrusel de imágenes usado en index y nosotros.
+   - Se mantiene separado para poder modificar el carrusel sin
+     afectar al resto del layout.
+   ================================================ */
+
+/*==================================================
+  CARRUSEL.CSS
+  - Estilos para carruseles de imágenes y banners
+==================================================*/
+
+/*==================================================
+  CARRUSEL.CSS
+  - Estilos específicos para el carrusel de imágenes
+  - Transiciones, flechas de navegación, indicadores, etc.
+==================================================*/
+
+/*
+Click nbfs://nbhost/SystemFileSystem/Templates/Licenses/license-default.txt to change this license
+Click nbfs://nbhost/SystemFileSystem/Templates/ClientSide/css.css to edit this template
+*/
+/* 
+    Created on : 27 oct. 2025, 1:56:29 p. m.
+    Author     : Johan Alexis
+*/
+
+/* Carrusel */
+
+.hero-container {
+    background: linear-gradient(135deg, rgba(5, 8, 22, 0.95), rgba(11, 59, 38, 0.95));
+    width: 100%;
+    max-width: 1200px;
+    margin: 80px auto; /* Centrado horizontal y baja un poco */
+    border-radius: 25px;
+    overflow: hidden;
+    box-shadow: 0 30px 60px rgba(0, 0, 0, 0.3);
+    background: rgba(255, 255, 255, 0.05);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(255, 255, 255, 0.1);
+}
+
+.hero-carousel {
+    width: 100%;
+    height: 600px;
+    position: relative;
+    overflow: hidden;
+}
+
+.carousel-container {
+    width: 100%;
+    height: 100%;
+    display: flex;
+    transition: transform 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.slide {
+    min-width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    padding: 0 5%;
+    background: linear-gradient(135deg, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.4) 100%);
+}
+
+.text-content {
+    flex: 1;
+    padding: 0 60px;
+    max-width: 600px;
+    z-index: 2;
+}
+
+.image-content {
+    flex: 1;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    z-index: 1;
+}
+
+.image-content img {
+    width: 80%;
+    max-width: 550px;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 0 25px 50px rgba(0,0,0,0.5);
+    transform: perspective(1000px) rotateY(-5deg) translateZ(50px);
+    transition: transform 0.5s ease;
+}
+
+.slide-badge {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    padding: 8px 20px;
+    border-radius: 20px;
+    font-size: 14px;
+    font-weight: 500;
+    display: inline-block;
+    margin-bottom: 20px;
+}
+
+.slide-title {
+    font-size: 3rem;
+    font-weight: 700;
+    line-height: 1.1;
+    margin-bottom: 20px;
+    background: linear-gradient(135deg, #ffffff 0%, #cccccc 100%);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.slide-description {
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    color: rgba(255,255,255,0.8);
+    max-width: 500px;
+}
+
+.cta-button {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    color: white;
+    padding: 15px 40px;
+    border: none;
+    border-radius: 30px;
+    font-size: 16px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-decoration: none;
+    display: inline-block;
+}
+
+.cta-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 15px 30px rgba(102, 126, 234, 0.4);
+}
+
+.navigation {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 12px;
+    z-index: 10;
+}
+
+.nav-dot {
+    width: 14px;
+    height: 14px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.3);
+    cursor: pointer;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+}
+
+.nav-dot.active {
+    background: white;
+    border-color: rgba(255,255,255,0.5);
+    transform: scale(1.2);
+}
+
+.control-buttons {
+    position: absolute;
+    top: 50%;
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+    padding: 0 30px;
+    z-index: 10;
+}
+
+.control-btn {
+    width: 50px;
+    height: 50px;
+    border-radius: 50%;
+    background: rgba(255, 255, 255, 0.1);
+    border: 2px solid rgba(255,255,255,0.2);
+    color: white;
+    font-size: 20px;
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+}
+
+.control-btn:hover {
+    background: rgba(255, 255, 255, 0.2);
+    transform: scale(1.1);
+}
+
+.progress-bar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 4px;
+    background: rgba(255,255,255,0.1);
+    z-index: 10;
+}
+
+.progress {
+    height: 100%;
+    background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+    width: 0%;
+    transition: width 5s linear;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+@keyframes scaleIn {
+    from {
+        opacity: 0;
+        transform: scale(0.9);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1);
+    }
+}
+
+.animate-text {
+    animation: fadeInUp 0.8s ease-out forwards;
+}
+
+.animate-image {
+    animation: scaleIn 0.8s ease-out forwards;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+    .slide-title {
+        font-size: 2.5rem;
+    }
+
+    .image-content img {
+        max-width: 500px;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero-carousel {
+        height: auto;
+        min-height: 500px;
+    }
+
+    .slide {
+        flex-direction: column;
+        padding: 80px 5% 60px;
+        text-align: center;
+    }
+
+    .text-content {
+        padding: 0 20px;
+        margin-bottom: 40px;
+    }
+
+    .image-content {
+        order: -1;
+        margin-bottom: 30px;
+    }
+
+    .image-content img {
+        max-width: 300px;
+        transform: none;
+    }
+
+    .slide-title {
+        font-size: 2rem;
+    }
+
+    .control-buttons {
+        padding: 0 15px;
+    }
+
+    .control-btn {
+        width: 45px;
+        height: 45px;
+        font-size: 18px;
+    }
+}
+
+@media (max-width: 480px) {
+    .hero-container {
+        border-radius: 15px;
+    }
+
+    .slide-title {
+        font-size: 1.8rem;
+    }
+
+    .slide-description {
+        font-size: 1rem;
+    }
+
+    .cta-button {
+        padding: 12px 30px;
+        font-size: 14px;
+    }
+
+    .text-content {
+        padding: 0 15px;
+    }
+}

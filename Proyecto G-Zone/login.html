@@ -1,0 +1,525 @@
+<!DOCTYPE html>
+
+<html lang="es">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>
+   G-Zone - Tienda Online de Videojuegos
+  </title>
+<link href="./css/general.css" rel="stylesheet"/>
+<link href="./css/auth.css" rel="stylesheet"/>
+<link href="./imagenes/iconos/favicon.png" rel="icon" type="image/png"/>
+<link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet"/>
+</head>
+<body class="auth-page-body">
+  <!-- Página de acceso: contiene los formularios de inicio de sesión y registro que trabajan con SistemaAutenticacion. -->
+<!-- Header -->
+<header class="header">
+<div class="container">
+<div class="logo">
+<img alt="alt" src="./imagenes/iconos/logo.png"/>
+</div>
+<!-- Botón hamburguesa -->
+<div class="menu-toggle" id="menu-toggle">
+<i class="fas fa-bars">
+</i>
+</div>
+<!-- Menú original (desktop) -->
+<nav class="nav">
+<ul>
+<li>
+<a class="nav-link" href="index.html">
+        Inicio
+       </a>
+</li>
+<li>
+<a class="nav-link" href="catalogo.html">
+        Catálogo
+       </a>
+</li>
+<li>
+<a class="nav-link" href="contactanos.html">
+        Contáctanos
+       </a>
+</li>
+<li>
+<a class="nav-link" href="nosotros.html">
+        Nosotros
+       </a>
+</li>
+</ul>
+</nav>
+<!-- Acciones originales (desktop) -->
+<div class="header-actions">
+<div class="search-box">
+<input id="search-input" placeholder="Buscar juegos..." type="text"/>
+<button id="search-btn">
+<i class="fas fa-search">
+</i>
+</button>
+</div>
+<button class="music-btn" id="playMusicBtn">
+<i class="fas fa-music">
+</i>
+</button>
+<div class="cart-icon" id="cart-toggle">
+<i class="fas fa-shopping-cart">
+</i>
+<span class="cart-count" id="cart-count">
+       0
+      </span>
+</div>
+</div>
+<audio id="bgMusic" loop="" src="./imagenes/testing/Feliz Navidad.mp3">
+</audio>
+</div>
+</header>
+<ul class="lightrope">
+<li>
+</li>
+<li>
+</li>
+<li>
+</li>
+<li>
+</li>
+<li>
+</li>
+<li>
+</li>
+<li>
+</li>
+<li>
+</li>
+<li>
+</li>
+<li>
+</li>
+<li>
+</li>
+<li>
+</li>
+<li>
+</li>
+<li>
+</li>
+<li>
+</li>
+<li>
+</li>
+<li>
+</li>
+<li>
+</li>
+<li>
+</li>
+<li>
+</li>
+</ul>
+<div aria-hidden="true" class="snow-layer">
+<div class="snow-layer-deep">
+</div>
+</div>
+<!-- Auth Page -->
+<section class="auth-page">
+<div class="auth-wrapper">
+<!-- Lado izquierdo: mensaje navideño gamer -->
+<div class="auth-hero">
+<div class="auth-hero-header">
+<span>
+        Especial navideño G-Zone
+       </span>
+<h1>
+        Inicia sesión y arma tu biblioteca gamer estas fiestas 🎄
+       </h1>
+<p>
+        Guarda tus compras, recibe ofertas exclusivas y sigue tus títulos favoritos en una sola cuenta.
+       </p>
+</div>
+<div class="auth-benefits">
+<div class="auth-benefit">
+<div class="auth-benefit-icon">
+         🎁
+        </div>
+<div>
+         Accede a promociones navideñas para tus juegos y periféricos favoritos.
+        </div>
+</div>
+<div class="auth-benefit">
+<div class="auth-benefit-icon">
+         🎮
+        </div>
+<div>
+         Guarda tu biblioteca digital y consulta tu historial de compras cuando quieras.
+        </div>
+</div>
+<div class="auth-benefit">
+<div class="auth-benefit-icon">
+         🔔
+        </div>
+<div>
+         Recibe alertas de ofertas y lanzamientos según tus géneros favoritos.
+        </div>
+</div>
+</div>
+<div class="auth-quote">
+       “Esta Navidad, que el mejor regalo sean partidas inolvidables.”
+      </div>
+</div>
+<!-- Lado derecho: login / registro -->
+<div class="auth-container">
+<div class="auth-tabs">
+ <button class="auth-tab active" onclick="switchToLogin()" type="button">
+  <i class="fas fa-right-to-bracket"></i>
+  Iniciar sesión
+ </button>
+ <button class="auth-tab" onclick="switchToRegister()" type="button">
+  <i class="fas fa-user-plus"></i>
+  Registrarse
+ </button>
+</div>
+<p class="auth-tabs-helper">
+ Elige si quieres iniciar sesión o crear una nueva cuenta en G-Zone.
+</p>
+<!-- Login Form -->
+<div class="auth-form" id="login-form-container">
+<h2>
+        Iniciar sesión
+       </h2>
+<p class="auth-intro">
+        Accede a tu cuenta para continuar con tus compras, revisar tu historial y retomar tus partidas pendientes.
+       </p>
+<ul class="auth-hints auth-hints-login">
+<li>
+         Usa el mismo correo que registraste en tu última compra o reserva.
+        </li>
+<li>
+         Si deseas cambiar tu contraseña, puedes hacerlo desde la opción "Cambiar contraseña".
+        </li>
+</ul>
+<form id="login-form">
+<div class="form-group">
+<label for="login-email">
+          Email
+         </label>
+<input id="login-email" name="email" required="" type="email"/>
+<i class="fas fa-envelope form-icon">
+</i>
+</div>
+<div class="form-group">
+<label for="login-password">
+          Contraseña
+         </label>
+<input id="login-password" name="password" required="" type="password"/>
+<i class="fas fa-lock form-icon">
+</i>
+<button class="password-toggle" onclick="togglePassword('login-password')" type="button">
+<i class="fas fa-eye">
+</i>
+</button>
+</div>
+<div class="form-options">
+<label class="checkbox-container">
+<input id="remember-me" type="checkbox"/>
+<span class="checkmark">
+</span>
+          Recordarme
+         </label>
+<a class="forgot-password" href="#" id="forgot-password-link">
+          Cambiar contraseña
+         </a>
+</div>
+<button class="auth-btn" type="submit">
+<i class="fas fa-sign-in-alt">
+</i>
+         Iniciar Sesión
+        </button>
+<div class="form-footer">
+<p>
+          ¿No tienes cuenta?
+          <a href="#" onclick="switchToRegister()">
+           Crear cuenta
+          </a>
+</p>
+</div>
+</form>
+</div>
+<!-- Register Form -->
+<div class="auth-form hidden" id="register-form-container">
+<h2>
+        Crear cuenta
+       </h2>
+<p class="auth-intro">
+        Crea tu cuenta para guardar tu biblioteca digital, recibir ofertas personalizadas y no perderte ninguna promoción navideña.
+       </p>
+<ul class="auth-hints auth-hints-register">
+<li>
+         Ingresa tus datos reales para facilitar el soporte y la validación de tus compras.
+        </li>
+<li>
+         Elige una contraseña segura que combine letras, números y símbolos.
+        </li>
+</ul>
+<form id="register-form">
+<div class="form-row">
+<div class="form-group">
+<label for="register-name">
+           Nombre
+          </label>
+<input id="register-name" name="name" required="" type="text"/>
+<i class="fas fa-user form-icon">
+</i>
+</div>
+<div class="form-group">
+<label for="register-lastname">
+           Apellidos
+          </label>
+<input id="register-lastname" name="lastname" required="" type="text"/>
+<i class="fas fa-user form-icon">
+</i>
+</div>
+</div>
+<div class="form-group">
+<label for="register-email">
+          Email
+         </label>
+<input id="register-email" name="email" required="" type="email"/>
+<i class="fas fa-envelope form-icon">
+</i>
+</div>
+<div class="form-group">
+<label for="register-password">
+          Contraseña
+         </label>
+<input id="register-password" minlength="6" name="password" required="" type="password"/>
+<i class="fas fa-lock form-icon">
+</i>
+<button class="password-toggle" onclick="togglePassword('register-password')" type="button">
+<i class="fas fa-eye">
+</i>
+</button>
+</div>
+<div class="form-group">
+<label for="register-confirm-password">
+          Confirmar Contraseña
+         </label>
+<input id="register-confirm-password" minlength="6" name="confirmPassword" required="" type="password"/>
+<i class="fas fa-lock form-icon">
+</i>
+<button class="password-toggle" onclick="togglePassword('register-confirm-password')" type="button">
+<i class="fas fa-eye">
+</i>
+</button>
+</div>
+<div class="form-group">
+<label for="register-birthdate">
+          Fecha de Nacimiento
+         </label>
+<input id="register-birthdate" name="birthdate" required="" type="date"/>
+<i class="fas fa-calendar form-icon">
+</i>
+</div>
+<div class="form-options">
+<label class="checkbox-container">
+<input id="accept-terms" required="" type="checkbox"/>
+<span class="checkmark">
+</span>
+          Acepto los
+          <a href="#" target="_blank">
+           términos y condiciones
+          </a>
+</label>
+<label class="checkbox-container">
+<input id="newsletter" type="checkbox"/>
+<span class="checkmark">
+</span>
+          Recibir ofertas y noticias por email
+         </label>
+</div>
+<button class="auth-btn" type="submit">
+<i class="fas fa-user-plus">
+</i>
+         Crear Cuenta
+        </button>
+<div class="form-footer">
+<p>
+          ¿Ya tienes cuenta?
+          <a href="#" onclick="switchToLogin()">
+           Iniciar sesión
+          </a>
+</p>
+</div>
+</form>
+</div>
+</div>
+<div class="auth-modal-overlay hidden" id="reset-password-modal">
+<div class="auth-modal">
+<div class="auth-modal-header">
+ <h3><i class="fas fa-key"></i> Restablecer contraseña</h3>
+<button class="auth-modal-close" id="close-reset-modal" type="button">
+<i class="fas fa-times"></i>
+</button>
+</div>
+<p class="auth-modal-description">
+      Ingresa el correo con el que te registraste y una nueva contraseña para tu cuenta.
+    </p>
+<form id="reset-password-form">
+<div class="form-group">
+<label for="reset-email">Correo electrónico</label>
+<input id="reset-email" name="email" required="" type="email"/>
+<i class="fas fa-envelope form-icon"></i>
+</div>
+<div class="form-group">
+<label for="reset-password">Nueva contraseña</label>
+<input id="reset-password" name="password" required="" type="password"/>
+<i class="fas fa-lock form-icon"></i>
+<button class="password-toggle" onclick="togglePassword('reset-password')" type="button">
+<i class="fas fa-eye"></i>
+</button>
+</div>
+<div class="form-group">
+<label for="reset-password-confirm">Confirmar contraseña</label>
+<input id="reset-password-confirm" name="passwordConfirm" required="" type="password"/>
+<i class="fas fa-lock form-icon"></i>
+<button class="password-toggle" onclick="togglePassword('reset-password-confirm')" type="button">
+<i class="fas fa-eye"></i>
+</button>
+</div>
+<button class="auth-btn" type="submit">
+<i class="fas fa-key"></i>
+        Actualizar contraseña
+      </button>
+</form>
+</div>
+</div>
+
+</div>
+</section>
+<!-- Footer -->
+<!-- Footer -->
+<footer class="footer" id="contacto">
+<div class="container">
+<div class="footer-content">
+<div class="footer-section">
+<h3>
+        G-Zone
+       </h3>
+<p>
+        Tu tienda online de videojuegos de confianza
+       </p>
+<div class="social-links">
+<a href="#">
+<i class="fab fa-facebook">
+</i>
+</a>
+<a href="#">
+<i class="fab fa-twitter">
+</i>
+</a>
+<a href="#">
+<i class="fab fa-instagram">
+</i>
+</a>
+<a href="#">
+<i class="fab fa-youtube">
+</i>
+</a>
+</div>
+</div>
+<div class="footer-section">
+<h4>
+        Información
+       </h4>
+<ul>
+<li>
+<a href="#">
+          Sobre nosotros
+         </a>
+</li>
+<li>
+<a href="#">
+          Términos y condiciones
+         </a>
+</li>
+<li>
+<a href="#">
+          Política de privacidad
+         </a>
+</li>
+<li>
+<a href="#">
+          Devoluciones
+         </a>
+</li>
+</ul>
+</div>
+<div class="footer-section">
+<h4>
+        Soporte
+       </h4>
+<ul>
+<li>
+<a href="#">
+          Centro de ayuda
+         </a>
+</li>
+<li>
+<a href="contactanos.html">
+          Contacto
+         </a>
+</li>
+<li>
+<a href="#">
+          Chat en vivo
+         </a>
+</li>
+<li>
+<a href="#">
+          FAQ
+         </a>
+</li>
+</ul>
+</div>
+<div class="footer-section">
+<h4>
+        Newsletter
+       </h4>
+<p>
+        Suscríbete para recibir ofertas exclusivas
+       </p>
+<div class="newsletter">
+<input placeholder="Tu email" type="email"/>
+<button>
+         Suscribirse
+        </button>
+</div>
+</div>
+</div>
+<div class="footer-bottom">
+<p>
+       © 2025 G-Zone. Todos los derechos reservados.
+      </p>
+</div>
+</div>
+</footer>
+<!-- Overlay para el modal del carrito -->
+<div class="overlay" id="overlay">
+</div>
+<!-- Scripts -->
+  <script src="./js/header.js">
+  </script>
+  <script src="./js/data.js">
+  </script>
+  <script src="./js/auth.js">
+  </script>
+  <script src="./js/cart.js">
+  </script>
+  <script src="./js/login.js">
+  </script>
+  <script src="./js/music.js">
+  </script>
+</script>
+
+</body>
+</html>

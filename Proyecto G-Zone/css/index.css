@@ -1,0 +1,743 @@
+/* ================================================
+   Hoja de estilos index.css
+   - Estilos específicos de la página de inicio (banner, secciones
+     de ofertas, recomendados, etc.).
+   - Solo se importa en index.html para no recargar otras páginas.
+   ================================================ */
+
+/*==================================================
+  INDEX.CSS
+  - Estilos específicos de la página de inicio (Index)
+  - Secciones: hero, destacados, recomendados, banners, etc.
+==================================================*/
+
+/*==================================================
+  INDEX.CSS
+  - Estilos específicos de la página de inicio (Index)
+  - Secciones: hero, destacados, recomendados, banners, etc.
+==================================================*/
+
+/* ===================== HOME PAGE WRAPPER ===================== */
+.home-page {
+    background: radial-gradient(circle at top, #020617 0%, #020617 40%, #020617 100%);
+    color: var(--text-light);
+}
+
+/* ===================== HERO ===================== */
+.hero {
+    background-image: url('../imagenes/navidad/paisaje_nieve.png');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: rgba(0,0,0,0.45);
+    background-blend-mode: overlay;
+
+    margin-top: 80px; /* Compensa el header fijo */
+    padding: 4rem 1.5rem 3rem;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: left;
+    border-bottom: 1px solid rgba(148, 163, 184, 0.25);
+
+}
+
+.hero-content {
+    max-width: 960px;
+}
+
+.hero-content h2 {
+    font-size: clamp(2.4rem, 4vw, 3.1rem);
+    margin-bottom: 1.25rem;
+    letter-spacing: 0.03em;
+}
+
+.hero-content p {
+    max-width: 640px;
+    font-size: 1.05rem;
+    color: var(--muted-text);
+    margin-bottom: 1.75rem;
+    line-height: 1.7;
+}
+
+.hero-content .cta-button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    padding: 0.9rem 1.9rem;
+    border-radius: 999px;
+    background: linear-gradient(120deg, var(--primary-color), var(--secondary-color));
+    color: var(--text-light);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 0.98rem;
+    letter-spacing: 0.04em;
+    box-shadow: 0 18px 40px rgba(220, 38, 38, 0.45);
+    transition:
+        transform 0.18s ease,
+        box-shadow 0.18s ease,
+        filter 0.18s ease;
+}
+
+.hero-content .cta-button::after {
+    content: "›";
+    font-size: 1.2rem;
+    transform: translateY(1px);
+}
+
+.hero-content .cta-button:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 24px 55px rgba(220, 38, 38, 0.6);
+    filter: brightness(1.05);
+}
+
+/* ===================== CARRUSEL WRAPPER ===================== */
+.carrusel {
+    padding: 0 1.5rem 3rem;
+    background: linear-gradient(to bottom, #020617 0%, #020617 65%, #020617 100%);
+}
+
+/* ===================== MAIN BODY (OFERTAS, CATEGORÍAS, CARRUSELES, TESTIMONIOS) ===================== */
+.main {
+    background:
+        radial-gradient(circle at top, rgba(56, 189, 248, 0.2), transparent 55%),
+        radial-gradient(circle at bottom, rgba(248, 113, 113, 0.18), transparent 55%),
+        linear-gradient(to bottom, #020617 0%, #020617 100%);
+    color: var(--text-light);
+    padding: 3rem 0 4rem;
+    border-top: 1px solid rgba(148, 163, 184, 0.25);
+    box-shadow: 0 -20px 60px rgba(0, 0, 0, 0.8);
+}
+
+.main .container {
+    max-width: 1200px;
+}
+
+/* ===================== TITULOS DE SECCIÓN ===================== */
+.offers h2,
+.categories h2,
+.category-products h2,
+.testimonials h2 {
+    position: relative;
+    text-align: left;
+    font-size: 1.6rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    margin-bottom: 1.8rem;
+    color: #e5e7eb;
+}
+
+.offers h2::after,
+.categories h2::after,
+.category-products h2::after,
+.testimonials h2::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -0.35rem;
+    width: 72px;
+    height: 3px;
+    border-radius: 999px;
+    background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+    opacity: 0.9;
+}
+
+/* ===================== OFERTAS ===================== */
+.offers {
+    padding: 0 1.5rem 3rem;
+}
+
+.offers-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 1.75rem;
+}
+
+/* Tarjetas dentro de Ofertas (usa la estructura global de .product-card de productos.css) */
+.offers-grid .product-card {
+    background: radial-gradient(145deg, #020617 0%, #111827 45%, #020617 100%);
+    border-radius: 1rem;
+    border: 1px solid rgba(148, 163, 184, 0.4);
+    box-shadow:
+        0 20px 40px rgba(15, 23, 42, 0.9),
+        0 0 0 1px rgba(15, 23, 42, 1);
+    color: var(--text-light);
+    overflow: hidden;
+    transition:
+        transform 0.18s ease,
+        box-shadow 0.18s ease,
+        border-color 0.18s ease,
+        background 0.18s ease;
+}
+
+.offers-grid .product-card:hover {
+    transform: translateY(-4px);
+    box-shadow:
+        0 26px 55px rgba(0, 0, 0, 0.95),
+        0 0 0 1px rgba(56, 189, 248, 0.4);
+    border-color: rgba(56, 189, 248, 0.55);
+}
+
+.offers-grid .product-title {
+    color: #e5e7eb;
+}
+
+.offers-grid .product-price {
+    color: var(--accent-color);
+}
+
+/* ===================== CATEGORÍAS ===================== */
+.categories {
+    padding: 0 1.5rem 3rem;
+}
+
+.categories .carousel-wrapper {
+    margin-top: 1.5rem;
+}
+
+.categories-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(130px, 1fr));
+    gap: 1rem;
+}
+
+.category-card {
+    position: relative;
+    padding: 0.9rem 1rem;
+    border-radius: 0.9rem;
+    background: radial-gradient(circle at top, rgba(15, 23, 42, 0.9), rgba(15, 23, 42, 1));
+    border: 1px solid rgba(75, 85, 99, 0.9);
+    color: var(--text-light);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 0.9rem;
+    font-weight: 500;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    cursor: pointer;
+    overflow: hidden;
+    transition:
+        transform 0.16s ease,
+        border-color 0.16s ease,
+        box-shadow 0.16s ease,
+        background 0.16s ease;
+}
+
+.category-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(circle at top, rgba(56, 189, 248, 0.38), transparent 60%);
+    opacity: 0;
+    transition: opacity 0.2s ease;
+}
+
+.category-card:hover::before {
+    opacity: 1;
+}
+
+.category-card:hover {
+    transform: translateY(-2px);
+    border-color: rgba(56, 189, 248, 0.9);
+    box-shadow: 0 16px 34px rgba(15, 23, 42, 0.9);
+}
+
+/* ===================== CARRUSELES DE PRODUCTOS POR CATEGORÍA ===================== */
+.category-products {
+    padding: 0 1.5rem 3.25rem;
+}
+
+.category-products:not(:last-of-type) {
+    border-bottom: 1px solid rgba(31, 41, 55, 0.85);
+}
+
+.category-products .carousel-wrapper {
+    position: relative;
+    margin-top: 1.5rem;
+}
+
+/* Carrusel horizontal tipo Steam */
+.category-products .carousel {
+    display: flex;
+    gap: 1.25rem;
+    overflow-x: auto;
+    scroll-behavior: smooth;
+    padding: 0.4rem 0.1rem 0.5rem;
+}
+
+.category-products .carousel::-webkit-scrollbar {
+    height: 6px;
+}
+
+.category-products .carousel::-webkit-scrollbar-track {
+    background: rgba(15, 23, 42, 1);
+}
+
+.category-products .carousel::-webkit-scrollbar-thumb {
+    background: linear-gradient(90deg, var(--primary-color), var(--secondary-color));
+    border-radius: 999px;
+}
+
+/* Botones de navegación del carrusel */
+.carousel-btn {
+    position: absolute;
+    top: 50%;
+    transform: translateY(-50%);
+    background: radial-gradient(circle at top, #111827, #020617);
+    color: var(--text-light);
+    border: 1px solid rgba(75, 85, 99, 0.9);
+    border-radius: 999px;
+    width: 38px;
+    height: 38px;
+    cursor: pointer;
+    display: grid;
+    place-items: center;
+    font-size: 1.1rem;
+    box-shadow: 0 10px 28px rgba(0, 0, 0, 0.95);
+    transition:
+        transform 0.16s ease,
+        box-shadow 0.16s ease,
+        border-color 0.16s ease,
+        background 0.16s ease;
+    z-index: 5;
+}
+
+.carousel-btn.left {
+    left: -0.5rem;
+}
+
+.carousel-btn.right {
+    right: -0.5rem;
+}
+
+.carousel-btn:hover {
+    transform: translateY(-50%) translateY(-1px);
+    border-color: rgba(56, 189, 248, 0.9);
+    box-shadow: 0 18px 40px rgba(0, 0, 0, 1);
+    background: radial-gradient(circle at top, rgba(56, 189, 248, 0.3), #020617);
+}
+
+/* Tarjetas de juegos solo dentro de los carruseles del home */
+.category-products .product-card,
+.offers-grid .product-card {
+    min-width: 240px;
+}
+
+/* Ajuste de contenido de la tarjeta dentro de los carruseles del home */
+.category-products .product-card .product-title {
+    color: #e5e7eb;
+}
+
+.category-products .product-card .product-price {
+    color: var(--accent-color);
+}
+
+/* ===================== TESTIMONIOS ===================== */
+.testimonials {
+    padding: 0 1.5rem 0;
+    color: var(--text-light);
+}
+
+.testimonials .carousel-wrapper {
+    margin-top: 2rem;
+}
+
+.testimonials .carousel {
+    display: flex;
+    flex-direction: column;
+    gap: 1.25rem;
+    align-items: center;
+}
+
+/* Tarjeta individual de testimonio */
+.testimonial {
+    background: rgba(15, 23, 42, 0.96);
+    padding: 1.5rem 1.75rem;
+    border-radius: 1rem;
+    width: 100%;
+    max-width: 720px;
+    border: 1px solid rgba(51, 65, 85, 0.95);
+    box-shadow:
+        0 18px 40px rgba(15, 23, 42, 1),
+        0 0 0 1px rgba(15, 23, 42, 1);
+    transition:
+        transform 0.18s ease,
+        box-shadow 0.18s ease,
+        border-color 0.18s ease;
+}
+
+.testimonial:hover {
+    transform: translateY(-2px);
+    border-color: rgba(56, 189, 248, 0.8);
+    box-shadow:
+        0 24px 55px rgba(15, 23, 42, 1),
+        0 0 0 1px rgba(56, 189, 248, 0.8);
+}
+
+/* Header del testimonio con avatar + nombre + juego */
+.user-info {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    margin-bottom: 0.6rem;
+}
+
+.avatar {
+    width: 48px;
+    height: 48px;
+    border-radius: 999px;
+    object-fit: cover;
+    border: 2px solid rgba(96, 165, 250, 0.8);
+    box-shadow: 0 0 0 1px rgba(15, 23, 42, 1);
+}
+
+.username {
+    display: block;
+    font-weight: 600;
+    font-size: 0.98rem;
+}
+
+.game {
+    display: block;
+    font-size: 0.82rem;
+    color: var(--muted-text);
+}
+
+/* Texto del comentario */
+.testimonial p {
+    margin: 0;
+    color: #e5e7eb;
+    line-height: 1.7;
+    font-size: 0.95rem;
+}
+
+/* ===================== RESPONSIVE ===================== */
+@media (max-width: 1024px) {
+    .hero {
+        padding-top: 5.5rem;
+    }
+
+    .hero-content {
+        text-align: center;
+    }
+
+    .hero-content p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+}
+
+@media (max-width: 768px) {
+    .hero {
+        padding: 4.5rem 1.25rem 2.75rem;
+    }
+
+    .main {
+        padding: 2.5rem 0 3rem;
+    }
+
+    .category-products {
+        padding-bottom: 2.5rem;
+    }
+
+    .carousel-btn.left {
+        left: 0;
+    }
+
+    .carousel-btn.right {
+        right: 0;
+    }
+}
+
+@media (max-width: 640px) {
+    .offers,
+    .categories,
+    .category-products,
+    .testimonials {
+        padding-inline: 1rem;
+    }
+
+    .testimonial {
+        padding-inline: 1.3rem;
+    }
+
+    .categories-grid {
+        grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+    }
+
+    .category-products .carousel {
+        gap: 1rem;
+    }
+}
+
+/* ===================== RESUMEN DE LA TIENDA (HOME) ===================== */
+.store-stats {
+    padding: 0 1.5rem 3rem;
+}
+
+.store-stats .container {
+    max-width: 1200px;
+}
+
+.store-stats-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+}
+
+.store-stat-card {
+    position: relative;
+    padding: 1.4rem 1.6rem;
+    border-radius: 1rem;
+    background: radial-gradient(circle at top, rgba(15, 23, 42, 0.95), rgba(15, 23, 42, 1));
+    border: 1px solid rgba(55, 65, 81, 0.9);
+    box-shadow:
+        0 16px 32px rgba(15, 23, 42, 0.9),
+        0 0 0 1px rgba(15, 23, 42, 1);
+    overflow: hidden;
+    transition:
+        transform 0.16s ease,
+        border-color 0.16s ease,
+        box-shadow 0.16s ease;
+}
+
+.store-stat-card::before {
+    content: "";
+    position: absolute;
+    inset: -40%;
+    background:
+        radial-gradient(circle at top left, rgba(56, 189, 248, 0.23), transparent 55%),
+        radial-gradient(circle at bottom right, rgba(248, 113, 113, 0.23), transparent 55%);
+    opacity: 0.75;
+    pointer-events: none;
+    mix-blend-mode: screen;
+}
+
+.store-stat-card:hover {
+    transform: translateY(-3px);
+    border-color: rgba(56, 189, 248, 0.9);
+    box-shadow:
+        0 22px 44px rgba(0, 0, 0, 0.95),
+        0 0 0 1px rgba(56, 189, 248, 0.7);
+}
+
+.store-stat-card .stat-label {
+    display: block;
+    font-size: 0.85rem;
+    text-transform: uppercase;
+    letter-spacing: 0.15em;
+    color: rgba(148, 163, 184, 0.95);
+    margin-bottom: 0.35rem;
+}
+
+.store-stat-card .stat-value {
+    display: block;
+    font-size: 1.8rem;
+    font-weight: 700;
+    color: #e5e7eb;
+    margin-bottom: 0.4rem;
+}
+
+.store-stat-card .stat-sub {
+    display: block;
+    font-size: 0.9rem;
+    color: rgba(209, 213, 219, 0.95);
+}
+
+/* ===================== TESTIMONIOS – ESTÉTICA AVANZADA ===================== */
+.testimonials {
+    position: relative;
+}
+
+.testimonials::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(circle at top left, rgba(56, 189, 248, 0.14), transparent 55%),
+        radial-gradient(circle at bottom right, rgba(248, 113, 113, 0.16), transparent 55%);
+    opacity: 0.8;
+    pointer-events: none;
+    mix-blend-mode: screen;
+}
+
+.testimonials .container {
+    position: relative;
+    z-index: 1;
+}
+
+.testimonial {
+    position: relative;
+    overflow: hidden;
+}
+
+.testimonial::before {
+    content: "“";
+    position: absolute;
+    top: -18px;
+    left: 12px;
+    font-size: 4.5rem;
+    color: rgba(148, 163, 184, 0.16);
+    font-family: "Georgia", serif;
+    pointer-events: none;
+}
+
+.testimonial::after {
+    content: "";
+    position: absolute;
+    inset-inline: 0;
+    bottom: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, rgba(56, 189, 248, 0.9), transparent);
+    opacity: 0.8;
+}
+
+/* Ajustes de layout en la cabecera del testimonio */
+.user-info {
+    position: relative;
+    z-index: 1;
+}
+
+.username::after {
+    content: " · Jugador verificado";
+    font-weight: 400;
+    font-size: 0.8rem;
+    color: rgba(148, 163, 184, 0.9);
+}
+
+.game::before {
+    content: "Jugando ";
+    font-weight: 400;
+    color: rgba(148, 163, 184, 0.85);
+}
+
+.game::after {
+    content: " · ★★★★☆";
+    margin-left: 0.25rem;
+    font-size: 0.8rem;
+    color: #facc15;
+}
+
+.testimonial p {
+    position: relative;
+    z-index: 1;
+    margin-top: 0.4rem;
+}
+
+/* ===================== GAMER PRO REFINEMENTS ===================== */
+
+/* Hero como panel principal tipo store */
+.hero {
+    padding: 4.5rem 1.75rem 3.25rem;
+}
+
+.hero-content {
+    max-width: 1100px;
+    border-radius: 1.5rem;
+    background:
+        radial-gradient(circle at top left, rgba(15, 23, 42, 0.98), rgba(15, 23, 42, 0.96));
+    border: 1px solid rgba(51, 65, 85, 0.95);
+    box-shadow:
+        0 28px 60px rgba(0, 0, 0, 0.95),
+        0 0 0 1px rgba(15, 23, 42, 1);
+    padding: 2.25rem 2.5rem;
+    backdrop-filter: blur(18px);
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-content::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background:
+        radial-gradient(circle at top left, rgba(56, 189, 248, 0.22), transparent 60%),
+        radial-gradient(circle at bottom right, rgba(248, 113, 113, 0.16), transparent 60%);
+    mix-blend-mode: screen;
+    opacity: 0.9;
+    pointer-events: none;
+}
+
+.hero-content h2 {
+    position: relative;
+    z-index: 1;
+    font-weight: 700;
+}
+
+.hero-content p,
+.hero-content .cta-button {
+    position: relative;
+    z-index: 1;
+}
+
+/* CTA más gamer */
+.hero-content .cta-button {
+    border: 1px solid rgba(15, 23, 42, 0.8);
+    text-transform: uppercase;
+}
+
+/* Store stats integración visual con hero/main */
+.store-stats {
+    margin-top: 1rem;
+}
+
+/* Cards de productos en home aún más tipo store */
+.offers-grid .product-card,
+.category-products .product-card {
+    position: relative;
+}
+
+.offers-grid .product-card::before,
+.category-products .product-card::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    border-radius: inherit;
+    background:
+        linear-gradient(120deg, rgba(56, 189, 248, 0.2), transparent 40%, rgba(248, 113, 113, 0.25));
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.2s ease;
+}
+
+.offers-grid .product-card:hover::before,
+.category-products .product-card:hover::before {
+    opacity: 1;
+}
+
+/* Categorías con sensación de tag seleccionable */
+.category-card {
+    text-shadow: 0 0 14px rgba(15, 23, 42, 0.9);
+}
+
+.category-card:active {
+    transform: scale(0.97) translateY(0);
+    box-shadow: none;
+}
+
+/* Testimonios slightly larger / center on big screens */
+@media (min-width: 1024px) {
+    .testimonials .carousel {
+        align-items: stretch;
+    }
+
+    .testimonial {
+        margin-inline: auto;
+    }
+}
+
+.hero-content-image {
+    max-width: 640px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.hero-santa-image {
+    width: 100%;
+    max-width: 520px;
+    border-radius: 24px;
+    box-shadow: 0 24px 60px rgba(15, 23, 42, 0.65);
+    object-fit: cover;
+}
